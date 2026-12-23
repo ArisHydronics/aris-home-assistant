@@ -40,8 +40,8 @@ See and control an [Aris](https://ariscomfort.com) heating, cooling and hot wate
 
 1. Open your Aris system in a web browser, usually at `http://aris.local`.
 2. Go to **Settings** > **Works with Aris** > **API tokens** and create a token. Choose **Control**, or **Read only** if Home Assistant should not change anything. Copy it right away: it is shown only once.
-3. Install **Aris** from the Home Assistant Marketplace and restart Home Assistant.
-4. Go to **Settings** > **Devices & services**. Your system may already be listed as discovered. If not, choose **Add integration** and search for **Aris**.
+3. In Home Assistant, go to **Settings** > **Marketplace** and install **Aris**.
+4. Go to **Settings** > **Devices & services**, choose **Add integration** and search for **Aris**. If you restarted Home Assistant after the install, your system may already be listed there as discovered.
 5. Enter the token, and choose the room each device is in.
 
 | Field | What to enter |
