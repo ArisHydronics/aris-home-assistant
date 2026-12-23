@@ -1,6 +1,6 @@
 # aioaris
 
-An async, typed Python client for the local API (`/api/v1`) of an Aris heating, cooling and hot water system.
+An async, typed Python client for the local API (`/api/v1`) of an Aris heating, cooling and hot water system. Aris builds and supports it, and the official [Home Assistant integration](https://github.com/ArisHydronics/aris-home-assistant) runs on it.
 
 ```bash
 pip install aioaris

@@ -8,6 +8,7 @@
 <!-- ha-marketplace:exclude-start -->
 
 [![Checks](https://github.com/ArisHydronics/aris-home-assistant/actions/workflows/checks.yml/badge.svg)](https://github.com/ArisHydronics/aris-home-assistant/actions/workflows/checks.yml)
+[![Release](https://img.shields.io/github/v/release/ArisHydronics/aris-home-assistant)](https://github.com/ArisHydronics/aris-home-assistant/releases/latest)
 [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
 [![Home Assistant 2026.12+](https://img.shields.io/badge/Home%20Assistant-2026.12%2B-18bcf2)](https://www.home-assistant.io)
 
@@ -15,7 +16,7 @@
 
 See and control an [Aris](https://ariscomfort.com) heating, cooling and hot water system in Home Assistant. Everything stays on your local network.
 
-This is the official integration. Aris builds and supports it, and it is available to every Aris customer.
+This is the official Aris integration. Aris builds, maintains and supports it for every Aris customer.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/dashboard-dark.png">

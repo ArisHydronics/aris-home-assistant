@@ -32,7 +32,7 @@ body:
     attributes:
       label: Version of the Aris integration
       description: Under **Settings** > **Devices & services** > **Aris**
-      placeholder: 0.1.0
+      placeholder: 1.0.0
     validations:
       required: true
   - type: textarea

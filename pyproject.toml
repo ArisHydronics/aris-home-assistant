@@ -1,10 +1,10 @@
 [project]
 name = "aris-home-assistant"
-version = "0.1.0"
+version = "1.0.0"
 description = "Home Assistant integration for Aris heating, cooling and hot water systems"
 license = "Apache-2.0"
 requires-python = ">=3.14.2,<3.15"
-dependencies = ["aioaris==0.1.0"]
+dependencies = ["aioaris==1.0.0"]
 
 [dependency-groups]
 dev = [
@@ -15,7 +15,8 @@ dev = [
   "ruff",
 ]
 
-# The library is not on PyPI. It has its own project and lockfile, because its
+# Use the library in this repository, not the one on PyPI, so a change to both
+# can be tested together. It has its own project and lockfile, because its
 # versions of everything must not depend on those of Home Assistant.
 [tool.uv]
 package = false

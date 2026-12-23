@@ -42,11 +42,11 @@ ARIS_SOURCE_DIR=/path/to/checkout uv run pytest
 If the library changed, release it first. Home Assistant installs it from PyPI.
 
 1. Set its version in `library/pyproject.toml`, in `dependencies` of `pyproject.toml` and in `requirements` of `custom_components/aris/manifest.json`. Run `uv lock` here and in `library/`.
-2. When that is on `main` and the checks pass, push a tag such as `aioaris-v0.1.0`. [`publish-library.yml`](.github/workflows/publish-library.yml) tests it and publishes it to PyPI.
+2. When that is on `main` and the checks pass, push a tag such as `aioaris-v1.0.0`. [`publish-library.yml`](.github/workflows/publish-library.yml) tests it and publishes it to PyPI.
 
 Then the integration:
 
 1. Set its version in `pyproject.toml` and in `custom_components/aris/manifest.json`, and run `uv lock`.
-2. When that is on `main` and the checks pass, publish a GitHub release with the same version as its tag, such as `0.1.0`. Say what changed: Home Assistant shows these notes to people before they update.
+2. When that is on `main` and the checks pass, publish a GitHub release with the same version as its tag, such as `1.0.0`. Say what changed: Home Assistant shows these notes to people before they update.
 
 Contributions are licensed under [Apache-2.0](LICENSE), like the rest of the project.

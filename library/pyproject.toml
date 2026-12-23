@@ -1,6 +1,6 @@
 [project]
 name = "aioaris"
-version = "0.1.0"
+version = "1.0.0"
 description = "Async client for the local API of an Aris heating, cooling and hot water system"
 readme = "README.md"
 license = "Apache-2.0"
@@ -9,7 +9,7 @@ authors = [{ name = "Aris Hydronics, Inc." }]
 requires-python = ">=3.13"
 dependencies = ["aiohttp>=3.11", "mashumaro>=3.17"]
 classifiers = [
-  "Development Status :: 3 - Alpha",
+  "Development Status :: 5 - Production/Stable",
   "Framework :: AsyncIO",
   "Intended Audience :: Developers",
   "Programming Language :: Python :: 3",
