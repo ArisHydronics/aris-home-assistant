@@ -1,0 +1,43 @@
+{
+  "entity": {
+    "binary_sensor": {
+      "heating": { "default": "mdi:water-boiler", "state": { "off": "mdi:water-boiler-off" } },
+      "sanitizing": { "default": "mdi:shield-check" }
+    },
+    "select": {
+      "mode": {
+        "default": "mdi:home-thermometer",
+        "state": {
+          "auto": "mdi:sun-snowflake-variant",
+          "cool": "mdi:snowflake",
+          "heat": "mdi:fire",
+          "off": "mdi:power"
+        }
+      }
+    },
+    "sensor": {
+      "boost_ends": { "default": "mdi:timer-sand" },
+      "charge": { "default": "mdi:gauge" },
+      "compressor": { "default": "mdi:engine" },
+      "cop": { "default": "mdi:heat-pump" },
+      "fan": { "default": "mdi:fan" },
+      "heat_pump_activity": { "default": "mdi:heat-pump" },
+      "heat_pump_status": { "default": "mdi:heat-pump-outline" },
+      "room_unit_activity": { "default": "mdi:hvac" },
+      "vacation_ready_by": { "default": "mdi:airplane-landing" }
+    },
+    "water_heater": {
+      "hot_water": {
+        "state_attributes": {
+          "operation_mode": {
+            "state": {
+              "auto": "mdi:water-thermometer",
+              "boost": "mdi:rocket-launch",
+              "vacation": "mdi:airplane"
+            }
+          }
+        }
+      }
+    }
+  }
+}

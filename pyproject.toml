@@ -1,0 +1,82 @@
+[project]
+name = "aris-home-assistant"
+version = "0.1.0"
+description = "Home Assistant integration for Aris heating, cooling and hot water systems"
+license = "Apache-2.0"
+requires-python = ">=3.14.2,<3.15"
+dependencies = ["aioaris==0.1.0"]
+
+[dependency-groups]
+dev = [
+  "mypy",
+  # The test helpers of Home Assistant, which bring that version of Home Assistant.
+  "pytest-homeassistant==2026.12.3",
+  "pytest-cov",
+  "ruff",
+]
+
+# The library is not on PyPI. It has its own project and lockfile, because its
+# versions of everything must not depend on those of Home Assistant.
+[tool.uv]
+package = false
+# What Home Assistant 2026.12.3 holds these to in its package_constraints.txt.
+constraint-dependencies = [
+  "bleak==3.0.2",
+  "bluetooth-auto-recovery==1.6.4",
+  "habluetooth==7.2.1",
+  "httpx==0.28.1",
+]
+
+[tool.uv.sources]
+aioaris = { path = "library", editable = true }
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+addopts = "-p no:respx"
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.coverage.run]
+branch = true
+source = ["custom_components.aris"]
+
+[tool.coverage.report]
+exclude_also = ["if TYPE_CHECKING:"]
+
+[tool.mypy]
+python_version = "3.14"
+strict = true
+files = ["custom_components", "tests"]
+explicit_package_bases = true
+
+[[tool.mypy.overrides]]
+module = "pytest_homeassistant.*"
+ignore_missing_imports = true
+
+[tool.ruff]
+extend-exclude = ["library"]
+
+# The rules of Home Assistant that matter most here.
+[tool.ruff.lint]
+select = [
+  "A", "ASYNC", "B", "BLE", "C4", "D", "DTZ", "E", "F", "FLY", "G", "I", "LOG",
+  "N", "PERF", "PGH", "PIE", "PL", "PT", "PTH", "RET", "RUF", "S", "SIM", "T20",
+  "TC", "TRY", "UP", "W",
+]
+ignore = [
+  "D203", "D213",
+  "E501",    # The formatter decides.
+  "PLR2004", # Numbers are clear where they are used.
+  "S311",    # Randomness here spreads out retries.
+  "TC001", "TC002", "TC003", # Home Assistant imports types normally.
+]
+
+[tool.ruff.lint.isort]
+force-sort-within-sections = true
+known-first-party = ["homeassistant"]
+combine-as-imports = true
+split-on-trailing-comma = false
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["ASYNC110", "PLR0913", "PLR0917", "S101", "S105", "S106"]

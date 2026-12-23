@@ -1,0 +1,249 @@
+{
+  "config": {
+    "flow_title": "{system_id}",
+    "step": {
+      "user": {
+        "title": "Connect to Aris",
+        "description": "To create an API token, open your Aris system in a web browser and go to **Settings** > **Works with Aris** > **API tokens**. Choose **Control**, or **Read only** if Home Assistant should not change anything.",
+        "data": {
+          "host": "Host",
+          "port": "Port",
+          "api_token": "API token"
+        },
+        "data_description": {
+          "host": "The hostname or IP address of your Aris system on your network.",
+          "port": "The port of your Aris system. This is 80 unless somebody changed it.",
+          "api_token": "The token you created in the settings of your Aris system. It is shown only once."
+        }
+      },
+      "zeroconf_confirm": {
+        "title": "Connect to Aris",
+        "description": "Found the Aris system {system_id} at {host}.\n\nTo create an API token, open your Aris system in a web browser and go to **Settings** > **Works with Aris** > **API tokens**. Choose **Control**, or **Read only** if Home Assistant should not change anything.",
+        "data": {
+          "api_token": "API token"
+        },
+        "data_description": {
+          "api_token": "The token you created in the settings of your Aris system. It is shown only once."
+        }
+      },
+      "reauth_confirm": {
+        "title": "Enter a new API token",
+        "description": "Your Aris system no longer accepts the API token. Create a new one in your Aris system under **Settings** > **Works with Aris** > **API tokens**.",
+        "data": {
+          "api_token": "API token"
+        },
+        "data_description": {
+          "api_token": "The token you created in the settings of your Aris system. It is shown only once."
+        }
+      },
+      "reconfigure": {
+        "title": "Change the connection",
+        "description": "Change where to find your Aris system, or use another API token.",
+        "data": {
+          "host": "Host",
+          "port": "Port",
+          "api_token": "New API token"
+        },
+        "data_description": {
+          "host": "The hostname or IP address of your Aris system on your network.",
+          "port": "The port of your Aris system. This is 80 unless somebody changed it.",
+          "api_token": "Leave this empty to keep using the current token."
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Failed to connect",
+      "invalid_auth": "Your Aris system does not accept this API token",
+      "invalid_host": "Enter only a hostname or an IP address, such as aris.local",
+      "needs_update": "This Aris system needs an update before it can work with Home Assistant",
+      "unknown": "Unexpected error"
+    },
+    "abort": {
+      "already_configured": "This Aris system is already set up",
+      "not_aris": "This is not an Aris system",
+      "unique_id_mismatch": "This is a different Aris system. Add it as a new one instead."
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "faults": {
+        "name": "Faults",
+        "state_attributes": {
+          "faults": {
+            "name": "Faults"
+          }
+        }
+      },
+      "heating": {
+        "name": "Heating"
+      },
+      "sanitizing": {
+        "name": "Sanitizing"
+      }
+    },
+    "select": {
+      "mode": {
+        "name": "Mode",
+        "state": {
+          "auto": "Heat and cool",
+          "cool": "Cool",
+          "heat": "Heat",
+          "off": "Off"
+        }
+      }
+    },
+    "sensor": {
+      "active_target_temperature": {
+        "name": "Heating to"
+      },
+      "boost_ends": {
+        "name": "Boost ends"
+      },
+      "bottom_temperature": {
+        "name": "Bottom temperature"
+      },
+      "charge": {
+        "name": "Charge"
+      },
+      "compressor": {
+        "name": "Compressor"
+      },
+      "cop": {
+        "name": "Coefficient of performance"
+      },
+      "electrical_energy": {
+        "name": "Electricity used"
+      },
+      "electrical_power": {
+        "name": "Electrical power"
+      },
+      "fan": {
+        "name": "Fan"
+      },
+      "flow": {
+        "name": "Water flow"
+      },
+      "heat_pump_activity": {
+        "name": "Activity",
+        "state": {
+          "cooling": "Cooling",
+          "defrost": "Defrosting",
+          "heating": "Heating",
+          "hot_water": "Heating hot water",
+          "idle": "Idle"
+        }
+      },
+      "heat_pump_status": {
+        "name": "Status",
+        "state": {
+          "fault": "Fault",
+          "running": "Running",
+          "standby": "Standby"
+        }
+      },
+      "middle_temperature": {
+        "name": "Middle temperature"
+      },
+      "outdoor_temperature": {
+        "name": "Outdoor temperature"
+      },
+      "return_air_temperature": {
+        "name": "Return air temperature"
+      },
+      "return_temperature": {
+        "name": "Return water temperature"
+      },
+      "room_unit_activity": {
+        "name": "Activity",
+        "state": {
+          "circulating": "Circulating air",
+          "cooling": "Cooling",
+          "heating": "Heating",
+          "idle": "Idle",
+          "inhibited": "Held off",
+          "off": "Off"
+        }
+      },
+      "supply_temperature": {
+        "name": "Supply water temperature"
+      },
+      "target_temperature": {
+        "name": "Target temperature"
+      },
+      "thermal_energy": {
+        "name": "Heat and cooling delivered"
+      },
+      "thermal_power": {
+        "name": "Thermal power"
+      },
+      "top_temperature": {
+        "name": "Top temperature"
+      },
+      "vacation_ready_by": {
+        "name": "Hot again by"
+      }
+    },
+    "water_heater": {
+      "hot_water": {
+        "state": {
+          "auto": "Normal",
+          "boost": "Boost",
+          "vacation": "Vacation"
+        },
+        "state_attributes": {
+          "operation_mode": {
+            "state": {
+              "auto": "Normal",
+              "boost": "Boost",
+              "vacation": "Vacation"
+            }
+          }
+        }
+      }
+    }
+  },
+  "exceptions": {
+    "cannot_connect": {
+      "message": "Your Aris system cannot be reached: {error}"
+    },
+    "command_failed": {
+      "message": "Your Aris system did not do this: {error}"
+    },
+    "control_unavailable": {
+      "message": "Aris can read this equipment but does not control it."
+    },
+    "hot_water_mode_unavailable": {
+      "message": "Choose Normal or Boost. Start a vacation in Aris, where you can enter the time to have hot water again."
+    },
+    "ignored": {
+      "message": "Aris did not use this change ({reason})."
+    },
+    "ignored_inactive_direction": {
+      "message": "Aris did not use this temperature, because the house is not heating or cooling in that direction."
+    },
+    "ignored_system_off": {
+      "message": "Aris did not use this temperature, because the house is off. Change the mode of the house first."
+    },
+    "ignored_zone_off": {
+      "message": "Aris did not use this temperature, because the room is off. Turn on the room first."
+    },
+    "invalid_auth": {
+      "message": "Your Aris system no longer accepts the API token. Enter a new one."
+    },
+    "mode_is_house_wide": {
+      "message": "A room can be off or do what the house does. To heat or cool, change the mode of the house."
+    },
+    "needs_update": {
+      "message": "This Aris system needs an update before it can work with Home Assistant."
+    },
+    "nothing_to_turn_on": {
+      "message": "The house is off, or its mode does not serve this room. Change the mode of the house first."
+    },
+    "read_only_token": {
+      "message": "The API token can only read. Create a token with Control access in your Aris system, then choose Reconfigure for Aris in Home Assistant."
+    },
+    "target_out_of_range": {
+      "message": "The hot water temperature must be between {min} and {max} {unit}."
+    }
+  }
+}
