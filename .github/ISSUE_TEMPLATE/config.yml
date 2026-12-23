@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Report a vulnerability
+    url: https://github.com/ArisHydronics/aris-home-assistant/security/advisories/new
+    about: Please do this in private, not in an issue.

@@ -1,0 +1,43 @@
+name: Something does not work
+description: Report a problem with Aris in Home Assistant
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Is your house not heating or cooling as it should, also without Home Assistant? Then contact your installer. This page is only about the integration.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we see it too?
+      placeholder: |
+        1. Set the living room to 70 °F
+        2. ...
+  - type: input
+    id: home-assistant
+    attributes:
+      label: Home Assistant version
+      description: Under **Settings** > **About**
+      placeholder: 2026.12.3
+    validations:
+      required: true
+  - type: input
+    id: aris
+    attributes:
+      label: Version of the Aris integration
+      description: Under **Settings** > **Devices & services** > **Aris**
+      placeholder: 0.1.0
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Diagnostics
+      description: |
+        Open the menu of the Aris entry, choose **Download diagnostics** and drop the file here. The token, the address, and the name and ID of your system are left out. The names of rooms and equipment are not.
