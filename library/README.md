@@ -2,8 +2,11 @@
 
 An async, typed Python client for the local API (`/api/v1`) of an Aris heating, cooling and hot water system.
 
-> [!NOTE]
-> **Coming soon.** It is not on PyPI yet, and it needs an Aris system release with `/api/v1`, which is not out yet.
+```bash
+pip install aioaris
+```
+
+You need an Aris system with a release that has `/api/v1`, and an API token. Create one in Aris under **Settings** > **Works with Aris** > **API tokens**.
 
 ```python
 import asyncio
