@@ -6,7 +6,7 @@ An async, typed Python client for the local API (`/api/v1`) of an Aris heating, 
 pip install aioaris
 ```
 
-You need an Aris system with a release that has `/api/v1`, and an API token. Create one in Aris under **Settings** > **Works with Aris** > **API tokens**.
+You need an Aris system with current software, and an API token. Create the token in Aris under **Settings** > **Works with Aris** > **API tokens**.
 
 ```python
 import asyncio

@@ -15,13 +15,12 @@
 
 See and control an [Aris](https://ariscomfort.com) heating, cooling and hot water system in Home Assistant. Everything stays on your local network.
 
+This is the official integration. Aris builds and supports it, and it is available to every Aris customer.
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/dashboard-dark.png">
   <img alt="A Home Assistant dashboard with the thermostat of a room, the hot water, the mode of the house and the readings of the heat pump" src="docs/dashboard-light.png">
 </picture>
-
-> [!NOTE]
-> **Coming soon.** You can read and try the code, but not install it yet. It is not in the Home Assistant Marketplace, and it needs an Aris system release with the local API at `/api/v1`, which is not out yet. The steps below are for when both are.
 
 ## What you can do with it
 
@@ -33,7 +32,7 @@ See and control an [Aris](https://ariscomfort.com) heating, cooling and hot wate
 
 ## What you need
 
-- An Aris system with a release that has `/api/v1`. If yours is older, Home Assistant says it needs an update.
+- An Aris system with current software.
 - Home Assistant 2026.12 or later, on the same network.
 
 ## Set it up
@@ -142,7 +141,7 @@ Aris sends changes as they happen, at most once a second for each device. Nothin
 
 | What you see | What to do |
 |---|---|
-| "This Aris system needs an update" | The release of your system does not have the API yet. Try again after its next update |
+| "This Aris system needs an update" | Update your Aris system, then try again |
 | "Failed to connect" | Open `http://aris.local` in a browser on the same network. If that fails too, use the IP address of the system |
 | "Your Aris system does not accept this API token" | Create a new token and copy all of it |
 | "The API token can only read" | Create a token with **Control**, then choose **Reconfigure** |

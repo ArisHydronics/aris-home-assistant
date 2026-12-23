@@ -8,9 +8,7 @@ rules:
   common-modules: done
   config-flow: done
   config-flow-test-coverage: done
-  dependency-transparency:
-    status: todo
-    comment: The library is not on PyPI yet.
+  dependency-transparency: done
   docs-actions:
     status: exempt
     comment: There are no actions beyond those of the entity platforms.
