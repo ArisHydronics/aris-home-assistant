@@ -6,7 +6,7 @@
     "climate.thermostats_heating",
     "climate.water_heaters"
   ],
-  "codeowners": ["@ArisHydronics"],
+  "codeowners": ["@matt-tucker"],
   "config_flow": true,
   "connectivity": ["network"],
   "documentation": "https://github.com/ArisHydronics/aris-home-assistant",

@@ -39,9 +39,7 @@ rules:
     comment: There is no options flow.
   docs-installation-parameters: done
   entity-unavailable: done
-  integration-owner:
-    status: todo
-    comment: The code owner is an organization. The rule asks for people.
+  integration-owner: done
   log-when-unavailable: done
   parallel-updates: done
   reauthentication-flow: done
