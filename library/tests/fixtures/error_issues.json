@@ -1,0 +1,12 @@
+{
+  "status": 400,
+  "body": {
+    "error": {
+      "code": "invalid_request",
+      "message": "The request body is not valid",
+      "issues": [
+        "heatSetpointC: Invalid input: expected number, received string"
+      ]
+    }
+  }
+}

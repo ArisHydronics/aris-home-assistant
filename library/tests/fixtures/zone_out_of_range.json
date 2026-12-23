@@ -1,0 +1,36 @@
+{
+  "status": 200,
+  "body": {
+    "applied": {
+      "heatSetpointC": 32.22
+    },
+    "adjusted": [
+      {
+        "field": "heatSetpointC",
+        "requested": 40,
+        "applied": 32.22,
+        "reason": "out_of_range"
+      }
+    ],
+    "ignored": [],
+    "affectedZoneIds": [
+      "living"
+    ],
+    "zone": {
+      "id": "living",
+      "name": "Living Room",
+      "tempC": 19.4,
+      "humidityPercent": 41,
+      "co2Ppm": 620,
+      "enabled": true,
+      "activity": "heating",
+      "heatSetpointC": 32.22,
+      "coolSetpointC": 24,
+      "supportsHeat": true,
+      "supportsCool": true,
+      "minSetpointC": 10,
+      "maxSetpointC": 32.22,
+      "online": true
+    }
+  }
+}

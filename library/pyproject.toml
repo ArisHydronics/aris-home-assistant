@@ -1,0 +1,49 @@
+[project]
+name = "aioaris"
+version = "0.1.0"
+description = "Async client for the local API of an Aris heating, cooling and hot water system"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+authors = [{ name = "Aris Hydronics, Inc." }]
+requires-python = ">=3.13"
+dependencies = ["aiohttp>=3.11", "mashumaro>=3.17"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Framework :: AsyncIO",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Topic :: Home Automation",
+  "Typing :: Typed",
+]
+
+[project.urls]
+Homepage = "https://github.com/ArisHydronics/aris-home-assistant/tree/main/library"
+Issues = "https://github.com/ArisHydronics/aris-home-assistant/issues"
+
+[build-system]
+requires = ["uv_build>=0.14,<0.15"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = ["mypy", "pytest", "pytest-aiohttp", "pytest-cov", "ruff"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["tests"]
+
+[tool.mypy]
+strict = true
+files = ["src", "tests"]
+
+[tool.coverage.run]
+branch = true
+source = ["aioaris"]
+
+[tool.ruff.lint]
+select = ["ALL"]
+ignore = ["COM812", "CPY", "D203", "D213", "RUF009"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["ANN401", "PLR2004", "S101", "S105", "S106"]

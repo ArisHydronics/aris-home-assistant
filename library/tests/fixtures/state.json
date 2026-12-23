@@ -1,0 +1,194 @@
+{
+  "status": 200,
+  "body": {
+    "system": {
+      "id": "TEST123",
+      "name": "Test House",
+      "version": "v2026.12.0",
+      "mode": "heat",
+      "capabilities": {
+        "modes": [
+          "off",
+          "heat",
+          "cool",
+          "auto"
+        ]
+      }
+    },
+    "zones": [
+      {
+        "id": "living",
+        "name": "Living Room",
+        "tempC": 19.4,
+        "humidityPercent": 41,
+        "co2Ppm": 620,
+        "enabled": true,
+        "activity": "heating",
+        "heatSetpointC": 20,
+        "coolSetpointC": 24,
+        "supportsHeat": true,
+        "supportsCool": true,
+        "minSetpointC": 10,
+        "maxSetpointC": 32.22,
+        "online": true
+      },
+      {
+        "id": "bedroom",
+        "name": "Bedroom",
+        "tempC": 20.45,
+        "humidityPercent": null,
+        "co2Ppm": null,
+        "enabled": true,
+        "activity": "idle",
+        "heatSetpointC": 20,
+        "coolSetpointC": 24,
+        "supportsHeat": true,
+        "supportsCool": true,
+        "minSetpointC": 10,
+        "maxSetpointC": 32.22,
+        "online": false
+      },
+      {
+        "id": "bath",
+        "name": "Bathroom",
+        "tempC": 21.5,
+        "humidityPercent": null,
+        "co2Ppm": null,
+        "enabled": true,
+        "activity": "idle",
+        "heatSetpointC": 20,
+        "coolSetpointC": 24,
+        "supportsHeat": true,
+        "supportsCool": false,
+        "minSetpointC": 10,
+        "maxSetpointC": 32.22,
+        "online": true
+      }
+    ],
+    "hotWater": [
+      {
+        "id": "dhw_main",
+        "name": "Hot Water",
+        "online": true,
+        "controllable": true,
+        "topTempC": 52.3,
+        "middleTempC": 49.8,
+        "bottomTempC": 44.6,
+        "chargePercent": 54,
+        "volumeLiters": 227,
+        "heating": true,
+        "mode": "auto",
+        "targetTempC": 55,
+        "activeTargetTempC": 55,
+        "minTargetTempC": 25,
+        "maxTargetTempC": 70,
+        "boostEndsAt": null,
+        "vacationReadyBy": null,
+        "sanitizing": false
+      }
+    ],
+    "equipment": {
+      "heatPumps": [
+        {
+          "id": "hp_1",
+          "name": "Heat Pump 1",
+          "online": true,
+          "activity": "heating",
+          "status": "running",
+          "supplyTempC": 41.2,
+          "returnTempC": 36.4,
+          "outdoorTempC": 3.5,
+          "flowLpm": 22.5,
+          "compressorPercent": 62
+        },
+        {
+          "id": "hp_2",
+          "name": "Heat Pump 2",
+          "online": true,
+          "activity": "idle",
+          "status": "standby",
+          "supplyTempC": 30.1,
+          "returnTempC": null,
+          "outdoorTempC": null,
+          "flowLpm": null,
+          "compressorPercent": null
+        }
+      ],
+      "roomUnits": [
+        {
+          "id": "fcu_living",
+          "name": "Living Room Unit",
+          "zoneId": "living",
+          "online": true,
+          "activity": "heating",
+          "fanPercent": 45,
+          "returnAirTempC": 19.8,
+          "supplyTempC": 40.1,
+          "returnTempC": 35.2
+        }
+      ],
+      "pumpStations": [
+        {
+          "id": "pump_station_1",
+          "name": "Pump Station",
+          "online": true
+        }
+      ],
+      "bufferTanks": [
+        {
+          "id": "buffer_main",
+          "name": "Buffer Tank",
+          "online": true,
+          "topTempC": 41,
+          "middleTempC": null,
+          "bottomTempC": 37.5,
+          "targetTempC": 42,
+          "chargePercent": 92,
+          "volumeLiters": 200
+        }
+      ]
+    },
+    "energy": {
+      "heatPumps": [
+        {
+          "id": "hp_1",
+          "name": "Heat Pump 1",
+          "electricalPowerKw": 1.84,
+          "thermalPowerKw": 7.36,
+          "cop": 4,
+          "lifetimeElectricalKwh": 5210.4,
+          "lifetimeThermalKwh": 19870.2
+        },
+        {
+          "id": "hp_2",
+          "name": "Heat Pump 2",
+          "electricalPowerKw": null,
+          "thermalPowerKw": null,
+          "cop": null,
+          "lifetimeElectricalKwh": null,
+          "lifetimeThermalKwh": null
+        }
+      ]
+    },
+    "faults": [
+      {
+        "id": "system:TEST123:S101",
+        "code": "S101",
+        "message": "System Pressure Low",
+        "severity": "warning",
+        "deviceType": "system",
+        "deviceId": "TEST123",
+        "since": "2026-12-23T16:55:46.509Z"
+      },
+      {
+        "id": "heat_pump:hp_2:P01",
+        "code": "P01",
+        "message": null,
+        "severity": "warning",
+        "deviceType": "heat_pump",
+        "deviceId": "hp_2",
+        "since": "2026-12-23T16:55:46.509Z"
+      }
+    ]
+  }
+}

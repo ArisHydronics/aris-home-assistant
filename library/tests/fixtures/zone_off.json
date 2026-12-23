@@ -1,0 +1,29 @@
+{
+  "status": 200,
+  "body": {
+    "applied": {
+      "enabled": false
+    },
+    "adjusted": [],
+    "ignored": [],
+    "affectedZoneIds": [
+      "bedroom"
+    ],
+    "zone": {
+      "id": "bedroom",
+      "name": "Bedroom",
+      "tempC": 20.45,
+      "humidityPercent": null,
+      "co2Ppm": null,
+      "enabled": false,
+      "activity": "idle",
+      "heatSetpointC": 20,
+      "coolSetpointC": 24,
+      "supportsHeat": true,
+      "supportsCool": true,
+      "minSetpointC": 10,
+      "maxSetpointC": 32.22,
+      "online": false
+    }
+  }
+}

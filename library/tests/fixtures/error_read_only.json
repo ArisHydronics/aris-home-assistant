@@ -1,0 +1,9 @@
+{
+  "status": 403,
+  "body": {
+    "error": {
+      "code": "read_only_token",
+      "message": "This API token can only read. Create a token with control access to make changes."
+    }
+  }
+}

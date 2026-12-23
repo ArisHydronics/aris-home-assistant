@@ -1,0 +1,9 @@
+{
+  "status": 400,
+  "body": {
+    "error": {
+      "code": "invalid_request",
+      "message": "targetTempC must be between 25\u00b0C and 70\u00b0C."
+    }
+  }
+}

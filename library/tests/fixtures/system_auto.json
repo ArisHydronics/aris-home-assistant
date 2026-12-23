@@ -1,0 +1,29 @@
+{
+  "status": 200,
+  "body": {
+    "applied": {
+      "mode": "auto"
+    },
+    "adjusted": [],
+    "ignored": [],
+    "affectedZoneIds": [
+      "living",
+      "bedroom",
+      "bath"
+    ],
+    "system": {
+      "id": "TEST123",
+      "name": "Test House",
+      "version": "v2026.12.0",
+      "mode": "auto",
+      "capabilities": {
+        "modes": [
+          "off",
+          "heat",
+          "cool",
+          "auto"
+        ]
+      }
+    }
+  }
+}

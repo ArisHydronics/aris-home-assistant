@@ -1,0 +1,31 @@
+{
+  "status": 200,
+  "body": {
+    "applied": {
+      "mode": "auto"
+    },
+    "adjusted": [],
+    "ignored": [],
+    "affectedZoneIds": [],
+    "hotWater": {
+      "id": "dhw_main",
+      "name": "Hot Water",
+      "online": true,
+      "controllable": true,
+      "topTempC": 52.3,
+      "middleTempC": 49.8,
+      "bottomTempC": 44.6,
+      "chargePercent": 54,
+      "volumeLiters": 227,
+      "heating": true,
+      "mode": "auto",
+      "targetTempC": 52,
+      "activeTargetTempC": 52,
+      "minTargetTempC": 25,
+      "maxTargetTempC": 70,
+      "boostEndsAt": null,
+      "vacationReadyBy": null,
+      "sanitizing": false
+    }
+  }
+}

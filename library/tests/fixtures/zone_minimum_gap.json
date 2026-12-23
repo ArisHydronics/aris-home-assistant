@@ -1,0 +1,37 @@
+{
+  "status": 200,
+  "body": {
+    "applied": {
+      "heatSetpointC": 25,
+      "coolSetpointC": 27.22
+    },
+    "adjusted": [
+      {
+        "field": "coolSetpointC",
+        "requested": null,
+        "applied": 27.22,
+        "reason": "minimum_gap"
+      }
+    ],
+    "ignored": [],
+    "affectedZoneIds": [
+      "bath"
+    ],
+    "zone": {
+      "id": "bath",
+      "name": "Bathroom",
+      "tempC": 21.5,
+      "humidityPercent": null,
+      "co2Ppm": null,
+      "enabled": true,
+      "activity": "heating",
+      "heatSetpointC": 25,
+      "coolSetpointC": 27.22,
+      "supportsHeat": true,
+      "supportsCool": false,
+      "minSetpointC": 10,
+      "maxSetpointC": 32.22,
+      "online": true
+    }
+  }
+}

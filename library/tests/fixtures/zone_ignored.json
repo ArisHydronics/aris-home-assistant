@@ -1,0 +1,30 @@
+{
+  "status": 200,
+  "body": {
+    "applied": {},
+    "adjusted": [],
+    "ignored": [
+      {
+        "field": "coolSetpointC",
+        "reason": "inactive_direction"
+      }
+    ],
+    "affectedZoneIds": [],
+    "zone": {
+      "id": "living",
+      "name": "Living Room",
+      "tempC": 19.4,
+      "humidityPercent": 41,
+      "co2Ppm": 620,
+      "enabled": true,
+      "activity": "heating",
+      "heatSetpointC": 21,
+      "coolSetpointC": 24,
+      "supportsHeat": true,
+      "supportsCool": true,
+      "minSetpointC": 10,
+      "maxSetpointC": 32.22,
+      "online": true
+    }
+  }
+}
