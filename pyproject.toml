@@ -10,7 +10,7 @@ dependencies = ["aioaris==1.0.0"]
 dev = [
   "mypy",
   # The test helpers of Home Assistant, which bring that version of Home Assistant.
-  "pytest-homeassistant==2026.12.3",
+  "pytest-homeassistant==2026.12.4",
   "pytest-cov",
   "ruff",
 ]
